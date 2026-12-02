@@ -90,7 +90,6 @@ Ownership changes often and isn't always public. This dataset reflects the best 
 - **Data:** [ODbL 1.0](https://opendatacommons.org/licenses/odbl/) or [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Use it freely, credit the project, and share improvements under the same terms.
 - **Code:** MIT License.
 
-*[Pick one data license and add the license files to the repo.]*
 
 ## Contact
 
