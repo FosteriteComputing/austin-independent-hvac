@@ -38,7 +38,6 @@ Every business gets one of these labels:
 
 A business is independent if it is owned and managed locally and isn't controlled by a private equity firm, a publicly traded company, or a large consolidator. If local owners keep a minority stake in a company that is controlled by one of these, we don't count it as independent.
 
-*[Edit this definition to match your own rules.]*
 
 ## How we verify
 
