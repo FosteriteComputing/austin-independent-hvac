@@ -1,5 +1,7 @@
 # [austin-independent-hvac]
+**Live site: [fosteritecomputing.github.io/austin-independent-hvac](https://fosteritecomputing.github.io/austin-independent-hvac/)**
 
+Search Austin-area HVAC companies and see whether each is independent, a franchise, or backed by a private equity firm, with sources.
 An open, community-maintained dataset that shows who owns local service businesses, starting with HVAC companies in Austin, Texas.
 
 Many private equity–backed companies keep the original local name after buying a shop. Customers often can't tell whether they're hiring a local owner or a national chain. This project makes ownership easy to look up, with a source for every claim.
