@@ -77,10 +77,10 @@ The data lives in `data/businesses.csv` with these columns:
 
 Spotted a mistake or know a company that's missing? See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report corrections and what sources we accept. The quickest way is the "Report a correction" link on any company's card on the [live site](https://fosteritecomputing.github.io/austin-independent-hvac/).
 **Business owners**
-If your company is listed incorrectly, open an issue or email [contact email] with your license number and a link or document supporting the correction. We aim to respond within [number] days.
+If your company is listed incorrectly, open an issue or email [fosteritecomputing@gmail.com] with your license number and a link or document supporting the correction. We aim to respond within [number] days.
 
 **Volunteers**
-We're looking for people to help verify businesses in their own city or trade. See `CONTRIBUTING.md` for how to start. *[Add this file later.]*
+We're looking for people to help verify businesses in their own city or trade. See `CONTRIBUTING.md` for how to start.
 
 ## Disclaimer
 
@@ -94,6 +94,6 @@ Ownership changes often and isn't always public. This dataset reflects the best 
 
 ## Contact
 
-[Constantine B Kutchka] · [eosophos@gmail.com] · **Live site: [fosteritecomputing.github.io/austin-independent-hvac](https://fosteritecomputing.github.io/austin-independent-hvac/)**
+[Constantine B Kutchka] · [fosteritecomputing@gmail.com] · **Live site: [fosteritecomputing.github.io/austin-independent-hvac](https://fosteritecomputing.github.io/austin-independent-hvac/)**
 
 Search Austin-area HVAC companies and see whether each is independent, a franchise, or backed by a private equity firm, with sources.
