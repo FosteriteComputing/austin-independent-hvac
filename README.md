@@ -73,7 +73,9 @@ The data lives in `data/businesses.csv` with these columns:
 1. Open an issue or pull request.
 2. Include at least one source link for any ownership claim.
 3. Entries without a source will not be merged.
+## Contributing
 
+Spotted a mistake or know a company that's missing? See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report corrections and what sources we accept. The quickest way is the "Report a correction" link on any company's card on the [live site](https://fosteritecomputing.github.io/austin-independent-hvac/).
 **Business owners**
 If your company is listed incorrectly, open an issue or email [contact email] with your license number and a link or document supporting the correction. We aim to respond within [number] days.
 
