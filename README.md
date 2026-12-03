@@ -94,4 +94,6 @@ Ownership changes often and isn't always public. This dataset reflects the best 
 
 ## Contact
 
-[Constantine B Kutchka] · [eosophos@gmail.com] · [website once live]
+[Constantine B Kutchka] · [eosophos@gmail.com] · **Live site: [fosteritecomputing.github.io/austin-independent-hvac](https://fosteritecomputing.github.io/austin-independent-hvac/)**
+
+Search Austin-area HVAC companies and see whether each is independent, a franchise, or backed by a private equity firm, with sources.
